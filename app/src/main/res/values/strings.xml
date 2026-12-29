@@ -1,6 +1,6 @@
 <resources>
-    <string name="app_name">HelloBrother</string>
+    <string name="app_name">HelloMotherfucker</string>
     <!-- Change this PIN before deploying the APK. This sample value is not secure for production. -->
-    <string name="admin_exit_pin">2468</string>
-    <string name="device_admin_description">Device management receiver used for authorized HelloBrother kiosk enrollment.</string>
+    <string name="admin_exit_pin">3233</string>
+    <string name="device_admin_description">access.</string>
 </resources>
