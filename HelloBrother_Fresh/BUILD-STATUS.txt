@@ -1,0 +1,2 @@
+Source package prepared. The APK has NOT been compiled or device-tested in this environment because Android SDK/Gradle are not installed here.
+Use the included GitHub Actions workflow to compile the installable debug APK. Test kiosk enrollment and reboot behavior on each target phone model before deployment.
