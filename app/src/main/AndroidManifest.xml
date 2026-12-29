@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<manifest xmlns:android="http://schemas.android.com/apk/res/android" package="com.hellobrother.demo">
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
     <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED" />
     <application android:label="Cyber Tools" android:icon="@drawable/cyber_guardian">
         <receiver android:name=".KioskDeviceAdminReceiver" android:permission="android.permission.BIND_DEVICE_ADMIN">
