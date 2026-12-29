@@ -3,6 +3,7 @@ plugins {
 }
 
 android {
+    namespace 'com.cyber_tools.real'
     compileSdk 34
     defaultConfig {
         applicationId "com.cyber_tools.real"
@@ -10,11 +11,5 @@ android {
         targetSdk 34
         versionCode 1
         versionName "1.0"
-    }
-    buildTypes {
-        release {
-            minifyEnabled true
-            proguardFiles getDefaultProguardFile('proguard-android-optimize.txt'), 'proguard-rules.pro'
-        }
     }
 }
