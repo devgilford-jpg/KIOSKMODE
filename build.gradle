@@ -1,7 +1,4 @@
-buildscript {
-    dependencies {
-        classpath 'com.android.tools.build:gradle:8.2.0'
-    }
+// Root build.gradle
+plugins {
+    id 'com.android.application' version '8.2.0' apply false
 }
-
-// REMOVE THE allprojects { repositories { ... } } BLOCK ENTIRELY. IT IS CAUSING THE CONFLICT.
