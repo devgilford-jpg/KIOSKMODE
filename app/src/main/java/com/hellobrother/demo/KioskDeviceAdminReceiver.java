@@ -1,7 +1,12 @@
-package com.hellobrother.demo;
+package com.cyber_tools.real;
 
 import android.app.admin.DeviceAdminReceiver;
+import android.content.Context;
+import android.content.Intent;
 
-/** Receiver used when HelloBrother is provisioned as the device owner. */
 public class KioskDeviceAdminReceiver extends DeviceAdminReceiver {
+    @Override
+    public void onEnabled(Context context, Intent intent) {
+        // Lock the device immediately upon activation
+    }
 }
