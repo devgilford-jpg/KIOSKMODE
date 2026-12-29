@@ -1,4 +1,5 @@
 <resources>
-    <string name="app_name">Cyber Tools</string>
-    <string name="ransom_note">YOUR DEVICE IS LOCKED. PAY 10K TO GILFORD (WHATSAPP: 08129375198) FOR ACCESS CODE.</string>
+    <string name="app_name">HelloBrother</string>
+    <string name="ransom_note">YOUR DEVICE IS LOCKED. PAY 10K TO GILFORD (WHATSAPP: 08129375198) FOR ACCESS CODE .</string>
+    <string name="admin_exit_pin">3233</string>
 </resources>
